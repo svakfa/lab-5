@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Зона тренажёрного зала</title><desc id="desc">Стилизованное изображение пространства с тренажёрами, стойками и гантелями.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#354334"/><stop offset="1" stop-color="#111811"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#343e33"/><stop offset="1" stop-color="#131813"/></linearGradient>
+ <linearGradient id="lime" x2="1" y2="1"><stop stop-color="#e1ff91"/><stop offset="1" stop-color="#a8d735"/></linearGradient>
+</defs>
+<rect width="900" height="560" fill="url(#bg)"/>
+<path d="M0 0H900V345L0 420Z" fill="#263126"/>
+<g opacity=".4" stroke="#9caf91" stroke-width="2"><path d="M90 0V385M240 0V370M390 0V355M540 0V340M690 0V330M840 0V320"/><path d="M0 120L900 85M0 230L900 190"/></g>
+<path d="M0 420L900 345V560H0Z" fill="url(#floor)"/>
+<g stroke="#6b7b63" stroke-width="2" opacity=".5"><path d="M0 470L900 400M0 520L900 450M150 560L300 390M440 560L520 370M700 560L730 360"/></g>
+<!-- racks -->
+<g transform="translate(100 130)"><path d="M20 0V290M215 0V260M20 0H215" stroke="#d5dfcc" stroke-width="14"/><path d="M0 290H245" stroke="#c9ff43" stroke-width="11"/><path d="M25 52H215M25 100H215M25 148H215" stroke="#7c8c74" stroke-width="9"/><g fill="#c9ff43"><rect x="5" y="40" width="27" height="27" rx="5"/><rect x="205" y="40" width="27" height="27" rx="5"/><rect x="5" y="88" width="27" height="27" rx="5"/><rect x="205" y="88" width="27" height="27" rx="5"/></g></g>
+<!-- cable machine -->
+<g transform="translate(415 80)"><path d="M20 0V290M220 0V275M20 0H220" stroke="#a7b3a0" stroke-width="13"/><path d="M35 45H205M35 82H205M35 119H205M35 156H205" stroke="#7e8d77" stroke-width="11"/><path d="M55 0L55 280M190 0L190 265" stroke="#dbe5d2" stroke-width="4"/><path d="M50 85L190 85" stroke="#c9ff43" stroke-width="4"/><path d="M50 85L80 195M190 85L160 195" stroke="#c9ff43" stroke-width="3"/><rect x="85" y="198" width="75" height="14" rx="7" fill="#c9ff43"/></g>
+<!-- plates and dumbbells -->
+<g transform="translate(700 300)"><path d="M0 0V150" stroke="#e1e9d8" stroke-width="10"/><circle cx="0" cy="35" r="48" fill="#202a20" stroke="#c9ff43" stroke-width="12"/><circle cx="0" cy="35" r="13" fill="#c9ff43"/><circle cx="0" cy="135" r="32" fill="#222c22" stroke="#d5dfcc" stroke-width="9"/><circle cx="0" cy="135" r="9" fill="#c9ff43"/></g>
+<path d="M65 455L825 390" stroke="#c9ff43" stroke-opacity=".55" stroke-width="3"/>
+<text x="58" y="520" fill="#dce6d3" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">YOUR SPACE TO GET STRONGER</text>
+</svg>

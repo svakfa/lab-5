@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+<title id="title">Иллюстративный портрет: Анна Миронова</title><desc id="desc">Стилизованный векторный портрет тренера спортивного клуба.</desc>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#665d4b"/><stop offset="1" stop-color="#161d17"/></linearGradient><radialGradient id="glow"><stop stop-color="#e2a9a0" stop-opacity=".28"/><stop offset="1" stop-color="#e2a9a0" stop-opacity="0"/></radialGradient></defs>
+<rect width="520" height="520" fill="url(#g)"/><circle cx="360" cy="145" r="190" fill="url(#glow)"/><circle cx="260" cy="240" r="175" fill="none" stroke="#e2a9a0" stroke-opacity=".22" stroke-width="2"/><circle cx="260" cy="240" r="145" fill="none" stroke="#fff" stroke-opacity=".08"/>
+<path d="M80 520Q95 360 205 342H315Q425 360 440 520Z" fill="#302c27"/><path d="M185 360L260 440L335 360" fill="none" stroke="#e2a9a0" stroke-width="9" opacity=".8"/>
+<path d="M195 235Q188 126 260 122Q333 126 325 238L312 319Q300 367 260 369Q220 367 208 319Z" fill="#e8c1a4"/>
+<path d="M184 227Q160 120 249 91Q336 88 340 187L325 218Q315 165 274 153Q240 185 190 177Z" fill="#20251f"/><path d="M208 250Q230 259 246 250M274 250Q293 257 310 247" stroke="#39352d" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M242 299Q260 308 281 298" stroke="#7d4d3e" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M82 480H438" stroke="#e2a9a0" stroke-opacity=".8" stroke-width="2"/><text x="30" y="48" fill="#e2a9a0" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">FIT LIFE / COACH</text><text x="490" y="490" text-anchor="end" fill="#e6ece0" fill-opacity=".75" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="3">ANNA</text>
+</svg>

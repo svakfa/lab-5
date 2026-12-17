@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" role="img" aria-labelledby="title desc">
+<title id="title">Иллюстрация тренажёрного зала</title><desc id="desc">Стилизованное изображение спортивного оборудования в тёмном зале с яркими лаймовыми акцентами.</desc>
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263126"/><stop offset="1" stop-color="#101610"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef2e8"/><stop offset=".48" stop-color="#879184"/><stop offset="1" stop-color="#343e34"/></linearGradient>
+ <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e0ff88"/><stop offset="1" stop-color="#a5d92c"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#c9ff43" stop-opacity=".26"/><stop offset="1" stop-color="#c9ff43" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#d5e0cc" stroke-opacity=".09"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect x="28" y="22" width="700" height="535" rx="25" fill="url(#wall)" stroke="#53604f" stroke-opacity=".55"/>
+<rect x="28" y="22" width="700" height="535" rx="25" fill="url(#grid)"/>
+<ellipse cx="440" cy="275" rx="260" ry="220" fill="url(#light)"/>
+<path d="M70 440L690 440" stroke="#c9ff43" stroke-opacity=".45" stroke-width="2"/>
+<path d="M70 454L690 454" stroke="#fff" stroke-opacity=".1"/>
+<!-- rear windows -->
+<g opacity=".8"><path d="M90 95H260V265H90z" fill="#182019" stroke="#6c7d64" stroke-width="3"/><path d="M175 95V265M90 180H260" stroke="#81917a" stroke-opacity=".4" stroke-width="2"/><path d="M285 95H410V265H285z" fill="#182019" stroke="#6c7d64" stroke-width="3"/><path d="M347 95V265M285 180H410" stroke="#81917a" stroke-opacity=".4" stroke-width="2"/></g>
+<!-- left weight machine -->
+<g transform="translate(80 235)">
+ <ellipse cx="110" cy="235" rx="130" ry="22" fill="#000" opacity=".35" filter="url(#shadow)"/>
+ <path d="M25 25V220M190 25V220M25 25H190" stroke="url(#metal)" stroke-width="12" stroke-linecap="round"/>
+ <path d="M44 38L170 38L170 71L44 71Z" fill="#283428" stroke="#95a18f" stroke-width="3"/>
+ <path d="M47 85H169M47 110H169M47 135H169M47 160H169" stroke="#83907d" stroke-width="9" stroke-linecap="round"/>
+ <path d="M13 218H205" stroke="#c9ff43" stroke-width="8" stroke-linecap="round"/>
+ <path d="M60 71V195M155 71V195" stroke="#c9ff43" stroke-width="4" stroke-opacity=".7"/>
+ <rect x="57" y="176" width="100" height="17" rx="8" fill="#c9ff43"/>
+ <path d="M85 193L73 220M130 193L142 220" stroke="#9ca697" stroke-width="8"/>
+</g>
+<!-- main barbell -->
+<g transform="translate(280 310) rotate(-8)">
+ <ellipse cx="170" cy="170" rx="220" ry="20" fill="#000" opacity=".32" filter="url(#shadow)"/>
+ <rect x="-15" y="-7" width="390" height="14" rx="7" fill="url(#metal)"/>
+ <rect x="7" y="-57" width="35" height="114" rx="8" fill="#c9ff43"/>
+ <rect x="48" y="-72" width="43" height="144" rx="9" fill="url(#metal)" stroke="#dce4d5" stroke-opacity=".5"/>
+ <rect x="283" y="-72" width="43" height="144" rx="9" fill="url(#metal)" stroke="#dce4d5" stroke-opacity=".5"/>
+ <rect x="336" y="-57" width="35" height="114" rx="8" fill="#c9ff43"/>
+ <circle cx="70" cy="0" r="9" fill="#151c15"/><circle cx="304" cy="0" r="9" fill="#151c15"/>
+</g>
+<!-- bench -->
+<g transform="translate(360 405)">
+ <path d="M0 0H205" stroke="#a8b3a0" stroke-width="18" stroke-linecap="round"/>
+ <path d="M55 8L34 88M161 8L182 88" stroke="#899582" stroke-width="11" stroke-linecap="round"/>
+ <path d="M20 88H196" stroke="#c9ff43" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g fill="#d5e1ce" opacity=".65"><circle cx="625" cy="120" r="3"/><circle cx="650" cy="145" r="2"/><circle cx="595" cy="160" r="2"/><circle cx="510" cy="75" r="2"/></g>
+<text x="88" y="510" fill="#c9ff43" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">TRAIN / FOCUS / REPEAT</text>
+<text x="640" y="510" text-anchor="end" fill="#aab7a2" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">FIT LIFE CLUB</text>
+</svg>
